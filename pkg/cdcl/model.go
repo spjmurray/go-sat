@@ -379,6 +379,7 @@ func (c *clause) Value() bool {
 
 func (c *clause) reset() {
 	c.Boolean.reset()
+	c.numDefined = 0
 
 	for i := range c.literalDefined {
 		c.literalDefined[i] = 0
